@@ -1,0 +1,50 @@
+{
+  "name": "aether-agent",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Self-hosted, agentic AI assistant with multi-provider chat, MCP tool use, grounded web research, skills, and long-term memory.",
+  "license": "MIT",
+  "author": "Krish J",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Krish-1507/Aether-multimodal-assistant.git"
+  },
+  "homepage": "https://github.com/Krish-1507/Aether-multimodal-assistant#readme",
+  "bugs": {
+    "url": "https://github.com/Krish-1507/Aether-multimodal-assistant/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "dotenv": "17.3.1",
+    "drizzle-orm": "0.45.2",
+    "next": "16.2.6",
+    "pg": "8.20.0",
+    "react": "19.2.6",
+    "react-dom": "19.2.6"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.1.17",
+    "@types/node": "22.19.15",
+    "@types/pg": "8.18.0",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "drizzle-kit": "0.31.10",
+    "eslint": "9.39.4",
+    "eslint-config-next": "16.2.6",
+    "postcss": "8.5.8",
+    "tailwindcss": "4.1.17",
+    "typescript": "5.9.3",
+    "vitest": "3.2.4"
+  }
+}
